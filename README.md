@@ -18,6 +18,8 @@ Open http://127.0.0.1:8765/index.html
 
 Link check (from private engineering tree): `support-site/verify-links.sh`
 
+Brand static assets (logos, favicons, `og-image.png`) live under `assets/` and site root; staged together via `scripts/export-support-site-public.sh`.
+
 ## GitHub Pages (after Founder authorizes push)
 
 - **Owner:** [Hojean130](https://github.com/Hojean130)
