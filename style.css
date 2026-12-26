@@ -204,3 +204,9 @@ footer.site { background: var(--surface); border-top: 1px solid var(--line); mar
 @media (max-width: 380px) {
   .lockup b { font-size: 1.2rem; } button[data-language] { padding: 0 12px; }
 }
+
+/* ---------- invitation ---------- */
+.invite { background: var(--wash); border-radius: 24px; padding: 20px 24px; margin: 24px 0; text-align: center; }
+main.doc .invite h2 { margin: 0 0 4px; font-size: 1.1rem; }
+main.doc .invite-code { margin: 4px auto 14px; font: 700 clamp(1.4rem, 7vw, 2rem)/1.3 ui-monospace, Menlo, monospace; letter-spacing: .04em; user-select: all; -webkit-user-select: all; }
+[data-invite][hidden], [data-invite-copied][hidden] { display: none; }

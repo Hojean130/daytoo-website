@@ -5,6 +5,8 @@
   "brandZh": "HJC Studio",
   "brandEn": "HJC Studio",
   "contactEmail": "jean29532788130@gmail.com",
+  "_iosDownloadUrlComment": "Empty until people can install the app by themselves. Then a https://testflight.apple.com/… or https://apps.apple.com/… address; invite.html shows the button by itself.",
+  "iosDownloadUrl": "",
   "firstPublishedZh": "2026年12月15日",
   "firstPublishedEn": "December 15, 2026",
   "effectiveDateZh": "2026年12月26日",
