@@ -47,8 +47,8 @@
   </div></details>
 </div></header>
 <main class="doc" id="main">
-  <div class="notice"><div lang="zh-Hant">版本 <code>daytoo-privacy-2026-12-v1</code> · 生效日：<span data-config="effectiveDateZh"></span> · 網站首次公開：<span data-config="firstPublishedZh"></span></div>
-    <div lang="en">Version <code>daytoo-privacy-2026-12-v1</code> · Effective: <span data-config="effectiveDateEn"></span> · Website first published: <span data-config="firstPublishedEn"></span></div></div>
+  <div class="notice"><div lang="zh-Hant">版本 <code>daytoo-privacy-2026-12-v2</code> · 生效日：<span data-config="effectiveDateZh"></span> · 網站首次公開：<span data-config="firstPublishedZh"></span></div>
+    <div lang="en">Version <code>daytoo-privacy-2026-12-v2</code> · Effective: <span data-config="effectiveDateEn"></span> · Website first published: <span data-config="firstPublishedEn"></span></div></div>
   <div lang="zh-Hant">
     <h1>隱私政策</h1>
     <p class="meta">控制者：<span data-config="operatorNameZh"></span> · 品牌：<span data-config="brandZh"></span> · 生效日：<span data-config="effectiveDateZh"></span> · 聯絡：<a data-config-mailto="contactEmail"></a></p>
@@ -60,10 +60,11 @@
     <ul>
       <li><strong>帳號：</strong>若你註冊登入，身分驗證資料（如電子郵件、Sign in with Apple 或 Google — <strong>以實際啟用的方式為準</strong>）由帳號服務處理。</li>
       <li><strong>健康與生活紀錄：</strong>你輸入或匯入的飲食、飲水、運動、睡眠、體重、生理週期、心情等（依你使用的功能）。此類資料可能屬於敏感之個人資料，我們僅為提供 App 功能而處理。</li>
-      <li><strong>健康圈與關懷：</strong>邀請、成員關係、你<strong>選擇分享</strong>的類別與內容、共同餐點份量確認、關懷訊息。</li>
+      <li><strong>健康圈與關懷：</strong>邀請、成員關係、你<strong>選擇分享</strong>的類別與內容、共同餐點份量確認、關懷訊息（包括你自己輸入的文字）、你是否開啟關心提醒（見第 6 節），以及你封鎖的人與送出的檢舉。</li>
       <li><strong>AI 餐點辨識：</strong>你主動送出辨識的餐點照片（見第 4 節，我們不保存照片本身）；以及辨識紀錄：照片的雜湊值、檔案大小與格式、語言、辨識出的食物與份量、使用次數與時間，用於提供結果、計算每月額度與防止濫用。</li>
       <li><strong>推播設定：</strong>若你開啟遠端推播：裝置推播代碼、時區、App 語言、安靜時段與鎖屏顯示層級。</li>
       <li><strong>裝置與偏好：</strong>App 語言、部分本機設定；你主動產生之匯出檔。</li>
+      <li><strong>iPhone 小工具：</strong>為了讓小工具顯示內容，App 會把<strong>你自己</strong>當天的熱量、飲水與心情存在這支手機上，不包含體重、生理週期或其他人的資料。你在小工具上記錄的飲水或心情，會在下次開啟 App 時存入你的紀錄。登出或刪除帳號時，手機上的這份資料會清除。</li>
       <li><strong>訂閱與購買：</strong>若你購買 Daytoo Plus，我們接收 Apple 簽署的交易資訊（交易編號、商品、購買與到期時間、續訂狀態、是否為 Apple 測試環境），驗證後記錄你的方案狀態。付款由 Apple 處理，我們<strong>不會</strong>取得你的信用卡或付款資料。</li>
     </ul>
     <h2>3. 利用目的</h2>
@@ -73,17 +74,21 @@
     <p>照片與說明只在該次辨識過程中使用，Daytoo <strong>不會</strong>把它們存入資料庫或日誌。OpenAI 以受託處理者身分依其 API 條款處理資料；我們已設定<strong>不提供</strong>你的照片、說明或辨識內容給 OpenAI 訓練模型，並要求 OpenAI 不儲存辨識請求；OpenAI 僅可能依其條款為偵測濫用保留請求內容，最長 30 天。</p>
     <p>辨識結果為估計值：營養數值優先取自 Daytoo 的食物資料庫；資料庫沒有的食物，會使用 AI 的估算，並在 App 內標示為「估算」。所有項目須經你確認後才會存入紀錄。你也可以不使用辨識，改用手動搜尋食物紀錄。</p>
     <h2>5. 推播與通知</h2>
-    <p><strong>本機飲水提醒</strong>僅在你的裝置排程，不在鎖屏顯示敏感健康數值。<strong>遠端推播</strong>由你在 App 內開啟或關閉：開啟後，時區、App 語言、安靜時段、鎖屏顯示層級與推播代碼會存於你的帳號，用於在適當時間送出提醒與關懷通知；登出時撤銷本裝置代碼。推播經推播服務商（美國）與 Apple 推播服務（APNs）送達，鎖屏文案為通用類型，不包含健康數值。</p>
+    <p><strong>本機飲水提醒</strong>僅在你的裝置排程，不在鎖屏顯示敏感健康數值。<strong>遠端推播</strong>由你在 App 內開啟或關閉：開啟後，時區、App 語言、安靜時段、鎖屏顯示層級與推播代碼會存於你的帳號，用於在適當時間送出提醒與關懷通知；登出時撤銷本裝置代碼。推播經推播服務商（美國）與 Apple 推播服務（APNs）送達。鎖定畫面的顯示方式可在通知設定中選擇：只顯示有新通知、顯示通知類別，或顯示一般內容。顯示一般內容時，關心通知例如寫「有人傳了一份關心給你」。無論哪一種，都不含姓名、關懷訊息原文或健康數值。</p>
+    <p><strong>鎖定畫面小工具</strong>預設不顯示任何紀錄；只有在你於 App 內開啟後，才會顯示當天的飲水量。</p>
     <h2>6. 共享與揭露</h2>
     <p>加入健康圈<strong>不</strong>代表分享全部類別；預設為私密，範圍由你在 App 內授權。我們委託下列對象處理資料：雲端託管商（帳號、資料庫與伺服器功能）、OpenAI（僅於你使用 AI 餐點辨識時，處理該次照片與你加的說明）、推播服務商與 Apple APNs（僅於你開啟遠端推播時）、Apple（App Store 付款與訂閱；若你使用 Sign in with Apple）、Google（僅於你使用 Google 登入時）。此外僅於法律要求或保護權利與安全時揭露。他人可能保留已收到的分享或匯出副本。</p>
+    <p><strong>關懷訊息：</strong>只有你和收到的人看得到，同一個健康圈的其他成員看不到。請不要在訊息裡填寫你不希望對方保留的內容。</p>
+    <p><strong>關心提醒：</strong>這項功能預設關閉，由你在每個健康圈分別開啟，可以選擇「今天心情偏低時」或「經期前一週（估算）」。開啟後，我們的伺服器會依你自己的心情或生理週期紀錄判斷當天是否符合；符合時，該圈的成員會看到一句提醒，並知道原因是心情或經期前的日子，但<strong>不會</strong>看到分數、紀錄或日期。開啟時，該項目也會一併設為與該圈分享摘要。你可以隨時關閉；停止分享該項目或離開健康圈時，提醒也會自動關閉。經期日期為估算，不是醫療判斷。</p>
+    <p><strong>檢舉與封鎖：</strong>你可以檢舉收到的關心，或檢舉、封鎖生活圈成員。檢舉關心時，我們會保存該則內容、你選的原因與補充說明；檢舉成員時，保存對方當時在該生活圈的暱稱、原因與補充說明。這些資料只用於處理檢舉。保存上限為 180 天；超過 180 天的檢舉，會在之後有新檢舉送出時清除。被檢舉或被封鎖的人不會收到通知。匯出個人資料時，會包含你封鎖的人與你送出的檢舉，不含別人對你的檢舉。</p>
     <h2>7. 保存、匯出、刪除與你的權利</h2>
-    <p>你可依 App 功能匯出資料，並刪除部分資料或整個帳號（見 <a href="account-deletion.html">帳號刪除說明</a>）；刪除資料或帳號時，AI 辨識紀錄會一併刪除。刪除帳號<strong>不會</strong>自動取消 App Store 訂閱；<strong>目前不會</strong>自動撤銷 Sign in with Apple（請依該頁說明於 iOS 設定處理）。</p>
+    <p>你可依 App 功能匯出資料，並刪除部分資料或整個帳號（見 <a href="account-deletion.html">帳號刪除說明</a>）；刪除資料或帳號時，AI 辨識紀錄、你寄出的關懷訊息、關心提醒設定、你封鎖的人與你送出的檢舉會一併刪除。刪除帳號<strong>不會</strong>自動取消 App Store 訂閱；<strong>目前不會</strong>自動撤銷 Sign in with Apple（請依該頁說明於 iOS 設定處理）。</p>
     <p>你得依個人資料保護法行使查詢、閱覽、複製、補充、更正、停止處理及刪除等權利，請寄信至 <a data-config-mailto="contactEmail"></a>。</p>
-    <p><strong>保存期間：</strong>你的紀錄會保存到你刪除該筆資料或帳號為止。刪除後，資料會從我們的正式資料庫移除。為了系統維護而製作的備份只用於復原，最長保留 30 天。依法必須留存的資料，只在法律要求的期間內保存。</p>
+    <p><strong>保存期間：</strong>你的紀錄會保存到你刪除該筆資料或帳號為止。檢舉紀錄另依第 6 節，保存上限為 180 天。刪除後，資料會從我們的正式資料庫移除。為了系統維護而製作的備份只用於復原，最長保留 30 天。依法必須留存的資料，只在法律要求的期間內保存。</p>
     <h2>8. 安全與跨境傳輸</h2>
     <p>我們採取合理技術與組織措施保護資料，但無法保證絕對安全。帳號與雲端資料儲存於雲端託管商<strong>位於澳洲雪梨的機房，在台灣境外</strong>；伺服器功能可能在鄰近你的區域處理請求。AI 辨識的照片與你加的說明會傳至 OpenAI（美國）處理，遠端推播經推播服務商（美國）與 Apple 送達。我們依法採取適當安全維護與跨境傳輸相關措施。準據法與管轄細節另見<a href="terms.html">服務條款</a>（<span data-config="jurisdictionZh"></span>）。</p>
     <h2>9. 兒童</h2>
-    <p>Daytoo 不以未滿法定年齡之兒童為對象。若你認為我們不慎取得兒童資料，請聯絡我們。</p>
+    <p>Daytoo 僅供年滿 18 歲者使用。若你認為我們不慎取得未滿 18 歲者的資料，請聯絡我們，我們會刪除。</p>
     <h2>10. 變更</h2>
     <p>我們可能更新本政策；「生效日」將於本頁標示。重大變更時可能於 App 內通知。</p>
     <h2>11. 聯絡</h2>
@@ -100,10 +105,11 @@
     <ul>
       <li><strong>Account:</strong> Sign-in identifiers via enabled providers (email, Apple, Google — as configured).</li>
       <li><strong>Health and lifestyle logs:</strong> Meals, water, activity, sleep, weight, cycle, mood, etc., as you use them — potentially sensitive.</li>
-      <li><strong>Circles and care:</strong> Invites, membership, fields you <strong>choose to share</strong>, shared meal portions, care messages.</li>
+      <li><strong>Circles and care:</strong> Invites, membership, fields you <strong>choose to share</strong>, shared meal portions, care messages (including words you write yourself), whether you turned on care reminders (see section 6), and the people you block and the reports you send.</li>
       <li><strong>AI meal recognition:</strong> Meal photos you choose to submit (see section 4; we do not store the photo itself), plus recognition records: the photo’s hash, file size and format, language, recognized foods and portions, usage counts and times — used to return results, track monthly allowance, and prevent abuse.</li>
       <li><strong>Push settings:</strong> If you turn on remote push: device push token, time zone, app language, quiet hours and lock-screen level.</li>
       <li><strong>Device and preferences:</strong> App language, some on-device settings; exports you create.</li>
+      <li><strong>iPhone widgets:</strong> So that the widgets have something to show, the app keeps <strong>your own</strong> calories, water and mood for the day on this phone. This never includes weight, cycle or anyone else’s data. Water or mood you log in a widget is saved to your records the next time you open the app. Signing out or deleting your account clears this copy.</li>
       <li><strong>Subscriptions and purchases:</strong> If you buy Daytoo Plus, we receive Apple-signed transaction information (transaction IDs, product, purchase and expiry times, renewal status, whether it is Apple’s test environment) and record your plan after verification. Apple processes payment; we do <strong>not</strong> receive your card or payment details.</li>
     </ul>
     <h2>3. Purposes</h2>
@@ -113,17 +119,21 @@
     <p>The photo and note are used only for that recognition; Daytoo does <strong>not</strong> store them in our database or logs. OpenAI processes them as our service provider under its API terms. We have configured our account so that your photos, notes and recognition content are <strong>not</strong> shared with OpenAI for model training, and we instruct OpenAI not to store recognition requests; OpenAI may only keep requests for abuse monitoring under its terms, for up to 30 days.</p>
     <p>Results are estimates: nutrition values come from Daytoo’s food database where it has the food; for other foods an AI estimate is used and marked as an estimate in the app. Nothing is saved until you confirm each item. You can always skip recognition and log foods manually.</p>
     <h2>5. Notifications</h2>
-    <p><strong>On-device water reminders</strong> stay on your device and never show health values on the lock screen. You can turn <strong>remote push</strong> on or off in the app. When on, your time zone, app language, quiet hours, lock-screen level and push token are stored on your account to send reminders and care notifications at suitable times; signing out revokes this device’s token. Delivery goes through a push delivery provider (United States) and Apple Push Notification service (APNs); lock-screen text is generic and contains no health values.</p>
+    <p><strong>On-device water reminders</strong> stay on your device and never show health values on the lock screen. You can turn <strong>remote push</strong> on or off in the app. When on, your time zone, app language, quiet hours, lock-screen level and push token are stored on your account to send reminders and care notifications at suitable times; signing out revokes this device’s token. Delivery goes through a push delivery provider (United States) and Apple Push Notification service (APNs). You choose how the lock screen looks: only that there is a notification, the type of notification, or general content. With general content, a care notice may say “Someone sent you some care.” None of these levels show names, the words of a care message, or health values.</p>
+    <p><strong>Lock Screen widgets</strong> show no records by default. They show the day’s water only if you turn that on in the app.</p>
     <h2>6. Sharing</h2>
     <p>Joining a circle does not share every category; defaults stay private. Processors: a cloud hosting provider (accounts, database and server functions), OpenAI (only when you use AI meal recognition, for that photo and the note you add), a push delivery provider and Apple APNs (only if you turn on remote push), Apple (App Store payments and subscriptions; Sign in with Apple if used), Google (only if you sign in with Google). Otherwise only where required by law or to protect rights and safety. Others may keep copies they already received.</p>
+    <p><strong>Care messages</strong> are visible only to you and the person you send them to, not to other members of the circle. Please leave out anything you would not want them to keep.</p>
+    <p><strong>Care reminders</strong> are off by default. You turn them on separately for each circle, for “When my mood is low today” or “The week before my period (estimate)”. When one is on, our server checks your own mood or cycle records to see whether the day fits; if it does, members of that circle see one line and know that it is about mood or the days before a period, but <strong>never</strong> scores, records or dates. Turning a reminder on also shares that item with the circle as a summary. You can turn it off at any time, and it ends by itself when you stop sharing that item or leave the circle. Period dates are estimates, not a medical assessment.</p>
+    <p><strong>Reports and blocks:</strong> You can report a care note you received, or report or block a circle member. For a reported note we keep its content, your reason and any details you add. For a reported member we keep the name they used in that circle, your reason and any details. We use this only to handle the report. Reports are kept for up to 180 days; older reports are cleared the next time someone sends a new report. People who are reported or blocked are not notified. An export of your data includes the people you blocked and the reports you sent, not reports others made about you.</p>
     <h2>7. Retention, export, deletion, and your rights</h2>
-    <p>Export and delete in the app (<a href="account-deletion.html">Account deletion</a>); deleting your data or account also deletes your AI recognition records. Deletion does <strong>not</strong> cancel App Store subscriptions; Sign in with Apple is <strong>not</strong> auto-revoked yet.</p>
+    <p>Export and delete in the app (<a href="account-deletion.html">Account deletion</a>); deleting your data or account also deletes your AI recognition records, the care messages you sent, your care reminder settings, the people you blocked and the reports you sent. Deletion does <strong>not</strong> cancel App Store subscriptions; Sign in with Apple is <strong>not</strong> auto-revoked yet.</p>
     <p>You may exercise rights under applicable law by emailing <a data-config-mailto="contactEmail"></a>.</p>
-    <p><strong>Retention:</strong> We keep your records until you delete them or your account. Deleted data is removed from our production database. Backups made for system maintenance are used only for recovery and kept for no more than 30 days. Data we are legally required to keep is held only for the period the law requires.</p>
+    <p><strong>Retention:</strong> We keep your records until you delete them or your account. Reports are kept under the 180-day limit in section 6. Deleted data is removed from our production database. Backups made for system maintenance are used only for recovery and kept for no more than 30 days. Data we are legally required to keep is held only for the period the law requires.</p>
     <h2>8. Security and cross-border transfers</h2>
     <p>Reasonable safeguards; no absolute guarantee. Account and cloud data are stored by our cloud hosting provider <strong>in Sydney, Australia, outside Taiwan</strong>; server functions may process requests in a region near you. Photos and notes for AI recognition are processed by OpenAI in the United States, and remote push is delivered through a push delivery provider (United States) and Apple. We apply appropriate safeguards for cross-border transfers. See <a href="terms.html">Terms</a> (<span data-config="jurisdictionEn"></span>).</p>
     <h2>9. Children</h2>
-    <p>Daytoo is not directed at children below the legal age. Contact us if you believe we received a child’s data.</p>
+    <p>Daytoo is for people 18 and older. If you believe we received data from someone younger, contact us and we will delete it.</p>
     <h2>10. Changes</h2>
     <p>We may update this policy; the effective date will be shown here. Material changes may be surfaced in the app.</p>
     <h2>11. Contact</h2>

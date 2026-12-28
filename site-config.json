@@ -1,5 +1,5 @@
 {
-  "_comment": "daytoo-website public bundle. Policy v1 (daytoo-terms/privacy-2026-12-v1) effective on the day it is published (set both effectiveDate fields then); firstPublished is site go-live only.",
+  "_comment": "daytoo-website public bundle. Policy v2 (daytoo-terms/privacy-2026-12-v2, migration 070) effective on the day it is published (set both effectiveDate fields then); firstPublished is site go-live only.",
   "operatorNameZh": "Jean Ho（HJC Studio）",
   "operatorNameEn": "Jean Ho (HJC Studio)",
   "brandZh": "HJC Studio",
@@ -9,8 +9,8 @@
   "iosDownloadUrl": "",
   "firstPublishedZh": "2026年12月15日",
   "firstPublishedEn": "December 15, 2026",
-  "effectiveDateZh": "2026年12月26日",
-  "effectiveDateEn": "December 26, 2026",
+  "effectiveDateZh": "2026年12月28日",
+  "effectiveDateEn": "December 28, 2026",
   "jurisdictionZh": "中華民國（台灣）",
   "jurisdictionEn": "Taiwan (Republic of China)",
   "entityNoticeZh": "由 Jean Ho 以 HJC Studio 品牌提供本服務。HJC Studio 為品牌名稱，不代表已登記之公司、商號或法人。",
